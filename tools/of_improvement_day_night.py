@@ -297,7 +297,7 @@ def available_obs_types(base_dir, days, tag, max_files=8):
 # ======================================================
 def plot_figure(impr, title, outfile):
     fig, axes = plt.subplots(2, 2, figsize=(15, 8), subplot_kw={"projection": proj}, constrained_layout=False)
-    fig.subplots_adjust(left=0.04, right=0.99, top=0.90, bottom=0.10, wspace=0.02, hspace=0.03)
+    fig.subplots_adjust(left=0.04, right=0.99, top=0.90, bottom=0.10, wspace=0.02, hspace=0.10)
 
     panels = [
         ("day", "delta_absmean", "(a) Δ|mean| day"),
